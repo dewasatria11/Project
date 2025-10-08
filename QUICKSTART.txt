@@ -1,0 +1,69 @@
+🚀 QUICK START GUIDE
+====================
+
+Ikuti langkah berikut untuk mulai menggunakan portfolio:
+
+STEP 1: Buka Website
+--------------------
+→ Double-click file: index.html
+→ Atau jalankan local server
+
+STEP 2: Register Akun
+---------------------
+→ Akan muncul halaman Login
+→ Klik link "Daftar di sini"
+→ Isi form registrasi:
+  
+  Nama Lengkap   : [Masukkan nama Anda]
+  Email          : [Masukkan email valid]
+  Password       : [Min. 6 karakter]
+  Konfirmasi Pass: [Ulangi password]
+  
+→ Klik tombol "Daftar"
+→ Tunggu pesan sukses
+→ Auto redirect ke Login
+
+STEP 3: Login
+-------------
+→ Masukkan Email & Password yang tadi didaftarkan
+→ Klik tombol "Login"
+→ Tunggu pesan sukses
+→ Auto redirect ke Welcome Page
+
+STEP 4: Welcome Page
+-------------------
+→ Anda akan melihat:
+  ✓ Nama Anda
+  ✓ Email Anda
+  ✓ Tanggal registrasi
+  
+→ Klik tombol "Lihat Portfolio"
+
+STEP 5: Portfolio
+----------------
+→ Anda sekarang di halaman Portfolio!
+→ Jelajahi semua konten
+→ Toggle Dark/Light mode (ikon moon/sun)
+→ Klik "Keluar" di navbar untuk logout
+
+TIPS:
+-----
+✨ Data tersimpan di browser (localStorage)
+✨ Jika clear browser data, perlu register lagi
+✨ Gunakan email berbeda untuk akun baru
+✨ Password minimal 6 karakter
+
+TROUBLESHOOTING:
+---------------
+❌ Jika stuck/error:
+   1. Buka browser console (F12)
+   2. Ketik: localStorage.clear()
+   3. Refresh halaman (F5)
+   4. Register ulang
+
+❌ Jika gambar/video tidak muncul:
+   1. Pastikan semua file di folder yang benar
+   2. Cek console untuk error
+   3. Pastikan path file benar
+
+SELAMAT MENCOBA! 🎉
